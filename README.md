@@ -21,8 +21,11 @@ archives contain this documentation, not an application installer or private sou
 
 Players on a self-hosted server only need their operator's portal address and login;
 they do not need to install Solo. Server operators should read [Server setup](SERVER_SETUP.md).
-Solo users should read [Solo setup](SOLO_SETUP.md). The editions have different
-features and safety boundaries; a Server feature is not automatically present in Solo.
+Solo users should read [Solo setup](SOLO_SETUP.md). The new Solo parity preview
+includes the same four equipment designers and seven character grant abilities
+as Server, plus build revisions/import-export and native augment visuals. Solo's
+local INI/save workflows and Server's account/global administration remain
+edition-specific. Older release assets do not automatically gain these features.
 
 ## Preview status and safety
 
