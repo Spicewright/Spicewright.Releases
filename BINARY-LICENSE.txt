@@ -1,0 +1,14 @@
+Spicewright compiled previews
+Copyright (c) 2026 Jono Keys. All rights reserved.
+
+The author permits users to download, install and use the official compiled
+Spicewright previews for their own Solo play and on self-hosted game servers
+they operate or are authorized to administer. Application source remains
+proprietary; publishing binaries does not grant a right to obtain, publish or
+redistribute private source code. No other rights are granted by this notice.
+
+Preview software is provided as-is, without warranties. Retain independent
+backups; use is at your own risk, subject to rights that cannot legally be excluded.
+
+Third-party components retain their respective licences and notices. This notice
+does not grant rights to third-party game artwork or other third-party material.
