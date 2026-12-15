@@ -6,7 +6,7 @@ It does not connect to official servers or replace the self-hosted Server portal
 1. Download the Solo installer or ZIP from the matching release. The ZIP contains
    the installer plus notices; it is not a different portable edition.
 2. Compare the SHA-256 with the checksum asset. In PowerShell, run
-   `Get-FileHash .\Spicewright-0.11.0-solo.preview.1-win-x64.exe -Algorithm SHA256`
+   `Get-FileHash .\Spicewright-0.11.0-solo.preview.2-win-x64.exe -Algorithm SHA256`
    (substitute the downloaded filename).
 3. Read the release's known limitations. Install per-user; no system-wide service
    is installed. Launch Spicewright and use its local browser interface.

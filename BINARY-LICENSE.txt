@@ -1,5 +1,5 @@
 Spicewright compiled previews
-Copyright (c) 2026 Jono Keys. All rights reserved.
+Copyright (c) 2026 Cpt_Keys. All rights reserved.
 
 The author permits users to download, install and use the official compiled
 Spicewright previews for their own Solo play and on self-hosted game servers
