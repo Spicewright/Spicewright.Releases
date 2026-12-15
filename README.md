@@ -14,8 +14,7 @@ Spicewright is independent and is not affiliated with or endorsed by the game pu
 | Server | Linux x64 or Windows x64 | Self-hosted browser portal with administrator/player accounts and assigned characters |
 
 Downloads appear under [Releases](https://github.com/Spicewright/Spicewright.Releases/releases).
-Drafts are visible only to repository maintainers; an empty public release list
-means nothing has been published yet. Check the version-specific release notes,
+Check the version-specific release notes,
 platform and SHA-256 checksums before installing. The automatic GitHub "Source code"
 archives contain this documentation, not an application installer or private source.
 
@@ -35,9 +34,6 @@ edition-specific. Older release assets do not automatically gain these features.
   character to be Offline with logout timers expired; online delivery is not supported.
 - Never expose Solo's local API or the game database to the internet.
 - Windows previews are unsigned; code-signing/SmartScreen reputation is not claimed.
-- The earlier Nexus upload is isolated pending Nexus staff review. The reason has
-  not been confirmed; these downloads are not represented as Nexus-approved or as
-  a confirmed false-positive resolution. Keep any existing security protection on.
 
 ## Support
 

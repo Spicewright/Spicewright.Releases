@@ -15,7 +15,7 @@ It does not connect to official servers or replace the self-hosted Server portal
 5. Close Dune before applying save changes or restoring a snapshot. Never test a
    new game-build combination on your only save copy.
 
-The 0.11.0-solo.preview.1 preview adds the seven character self-service actions:
+The current preview includes seven character self-service actions:
 ordinary items/resources, fill carried water, Solaris, scrip, intel, XP and added
 unspent skill points. It also includes native augment visuals, immutable build
 revisions and build-v1 JSON import/export. It retains Solo's INI tools, packages
@@ -27,10 +27,6 @@ its operation ID for an unchanged retry; do not change inputs to bypass an
 uncertain result. Restoring a snapshot rolls back the entire profile. Quest and
 research schematics, online grants and arbitrary skill-module unlocking are not
 supported. Current reference build: 27266222; future builds are not implied safe.
-
-The older 0.10.0-preview.4 draft (previously labelled 0.10.1 on Nexus) is unchanged
-and superseded; it does not contain these parity features. Both versions remain
-previews. Test results and remaining in-game checks are disclosed per release.
 
 Do not port-forward the Solo interface. It is for this computer's local saves,
 not a multi-user web service. No anti-cheat bypass is provided.
